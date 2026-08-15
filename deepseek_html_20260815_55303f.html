@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DECENT VUITITION — 50 Premium Footwear</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET & BASE ===== */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #6c3bf1;
+      --primary-dark: #5228c9;
+      --primary-light: #8b6bf7;
+      --secondary: #f97316;
+      --accent: #10b981;
+      --dark: #0f0e17;
+      --gray-900: #1a1a2e;
+      --gray-800: #2d2d44;
+      --gray-700: #4a4a6a;
+      --gray-600: #6b6b8a;
+      --gray-400: #a0a0b8;
+      --gray-200: #e2e2f0;
+      --gray-100: #f4f4fb;
+      --white: #ffffff;
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+      --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.14);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --male-color: #3b82f6;
+      --female-color: #ec4899;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--gray-100);
+      color: var(--dark);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    ul {
+      list-style: none;
+    }
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(108, 59, 241, 0.35);
+    }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: #fff;
+    }
+    .btn-secondary:hover {
+      background: #e86a0c;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(249, 115, 22, 0.35);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .btn-male {
+      background: var(--male-color);
+      color: #fff;
+    }
+    .btn-male:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+    }
+
+    .btn-female {
+      background: var(--female-color);
+      color: #fff;
+    }
+    .btn-female:hover {
+      background: #db2777;
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 8px 18px;
+      font-size: 0.85rem;
+    }
+    .btn-danger {
+      background: #ef4444;
+      color: #fff;
+    }
+    .btn-danger:hover {
+      background: #dc2626;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--dark);
+      flex-shrink: 0;
+    }
+    .logo i {
+      color: var(--primary);
+      font-size: 1.6rem;
+    }
+    .logo span {
+      color: var(--primary);
+    }
+
+    .search-wrap {
+      flex: 1;
+      max-width: 500px;
+      position: relative;
+      margin: 0 16px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 10px 20px 10px 48px;
+      border: 2px solid var(--gray-200);
+      border-radius: 50px;
+      font-size: 0.95rem;
+      background: var(--gray-100);
+      transition: var(--transition);
+      font-family: inherit;
+      outline: none;
+    }
+    .search-wrap input:focus {
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(108, 59, 241, 0.12);
+    }
+    .search-wrap .search-icon {
+      position: absolute;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--gray-600);
+      font-size: 1rem;
+      pointer-events: none;
+    }
+    .search-wrap .search-clear {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--gray-400);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 4px 8px;
+      border-radius: 50%;
+      transition: var(--transition);
+      display: none;
+    }
+    .search-wrap .search-clear:hover {
+      color: var(--dark);
+      background: var(--gray-200);
+    }
+    .search-wrap .search-clear.visible {
+      display: block;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .header-actions .icon-btn {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: transparent;
+      border: none;
+      font-size: 1.25rem;
+      color: var(--gray-700);
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+    }
+    .header-actions .icon-btn:hover {
+      background: var(--gray-100);
+      color: var(--primary);
+    }
+
+    .cart-btn {
+      position: relative;
+    }
+    .cart-count {
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      background: var(--secondary);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #fff;
+      transition: var(--transition);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      color: var(--dark);
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--gray-900) 100%);
+      color: #fff;
+      padding: 64px 0 72px;
+      margin-bottom: 48px;
+      border-radius: 0 0 48px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: -60%;
+      right: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(108, 59, 241, 0.15) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .hero-content {
+      flex: 1 1 400px;
+    }
+    .hero-content .badge {
+      display: inline-block;
+      background: rgba(108, 59, 241, 0.2);
+      color: var(--primary-light);
+      padding: 4px 16px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(108, 59, 241, 0.25);
+    }
+    .hero-content h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero-content h1 .highlight-male {
+      color: var(--male-color);
+    }
+    .hero-content h1 .highlight-female {
+      color: var(--female-color);
+    }
+    .hero-content p {
+      font-size: 1.1rem;
+      color: var(--gray-400);
+      max-width: 460px;
+      margin-bottom: 28px;
+    }
+    .hero-content .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-image {
+      flex: 0 0 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-image .hero-icon {
+      font-size: 9rem;
+      color: var(--primary-light);
+      opacity: 0.7;
+      filter: drop-shadow(0 12px 40px rgba(108, 59, 241, 0.3));
+    }
+
+    /* ===== GENDER TABS ===== */
+    .gender-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .gender-tabs .tab-btn {
+      padding: 12px 36px;
+      border-radius: 50px;
+      border: 2px solid var(--gray-200);
+      background: var(--white);
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: inherit;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .gender-tabs .tab-btn i {
+      font-size: 1.2rem;
+    }
+    .gender-tabs .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .gender-tabs .tab-btn.active-male {
+      background: var(--male-color);
+      color: #fff;
+      border-color: var(--male-color);
+    }
+    .gender-tabs .tab-btn.active-female {
+      background: var(--female-color);
+      color: #fff;
+      border-color: var(--female-color);
+    }
+    .gender-tabs .tab-btn.active-all {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* ===== SECTION TITLES ===== */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .section-header h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    .section-header h2 i {
+      margin-right: 8px;
+    }
+    .section-header .view-all {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+    .section-header .view-all:hover {
+      color: var(--primary-dark);
+      gap: 12px;
+    }
+
+    /* ===== PRODUCT GRID ===== */
+    .products-section {
+      padding: 0 0 64px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    /* ===== PRODUCT CARD ===== */
+    .product-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      border: 1px solid var(--gray-200);
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--primary-light);
+    }
+
+    .product-card .image-wrap {
+      background: var(--gray-100);
+      padding: 24px 16px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 220px;
+      position: relative;
+      overflow: hidden;
+    }
+    .product-card .image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: var(--transition);
+    }
+    .product-card:hover .image-wrap img {
+      transform: scale(1.04);
+    }
+
+    .product-card .badge-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .product-card .badge-tag.sale {
+      background: var(--secondary);
+    }
+    .product-card .badge-tag.new {
+      background: var(--primary);
+    }
+    .product-card .badge-tag.male {
+      background: var(--male-color);
+    }
+    .product-card .badge-tag.female {
+      background: var(--female-color);
+    }
+
+    .product-card .body {
+      padding: 18px 20px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card .body .category {
+      font-size: 0.75rem;
+      color: var(--gray-600);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .product-card .body .category .gender-icon {
+      margin-right: 4px;
+    }
+    .product-card .body h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      line-height: 1.3;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .product-card .body .rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.85rem;
+      color: #f59e0b;
+      margin-bottom: 8px;
+    }
+    .product-card .body .rating span {
+      color: var(--gray-600);
+      margin-left: 4px;
+    }
+
+    .product-card .body .price-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      margin-top: auto;
+    }
+    .product-card .body .price-row .current {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+    .product-card .body .price-row .original {
+      font-size: 0.95rem;
+      color: var(--gray-600);
+      text-decoration: line-through;
+    }
+
+    .product-card .body .add-btn {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+    }
+    .product-card .body .add-btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(108, 59, 241, 0.3);
+    }
+    .product-card .body .add-btn.in-cart {
+      background: var(--accent);
+    }
+    .product-card .body .add-btn.in-cart:hover {
+      background: #059669;
+    }
+    .product-card .body .add-btn.btn-male-style {
+      background: var(--male-color);
+    }
+    .product-card .body .add-btn.btn-male-style:hover {
+      background: #2563eb;
+    }
+    .product-card .body .add-btn.btn-female-style {
+      background: var(--female-color);
+    }
+    .product-card .body .add-btn.btn-female-style:hover {
+      background: #db2777;
+    }
+
+    /* ===== CART SIDEBAR ===== */
+    .cart-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+    }
+    .cart-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .cart-sidebar {
+      position: fixed;
+      top: 0;
+      right: -440px;
+      width: 420px;
+      max-width: 92vw;
+      height: 100%;
+      background: var(--white);
+      z-index: 2001;
+      box-shadow: -8px 0 40px rgba(0, 0, 0, 0.12);
+      transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .cart-sidebar.open {
+      right: 0;
+    }
+
+    .cart-sidebar .cart-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--gray-200);
+      flex-shrink: 0;
+    }
+    .cart-sidebar .cart-header h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cart-sidebar .cart-header h2 i {
+      color: var(--primary);
+    }
+    .cart-sidebar .cart-header .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--gray-600);
+      transition: var(--transition);
+      padding: 4px;
+    }
+    .cart-sidebar .cart-header .close-btn:hover {
+      color: var(--dark);
+      transform: rotate(90deg);
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px;
+    }
+    .cart-items .empty-msg {
+      text-align: center;
+      color: var(--gray-600);
+      padding: 48px 0;
+      font-size: 1.05rem;
+    }
+    .cart-items .empty-msg i {
+      font-size: 3rem;
+      color: var(--gray-400);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--gray-200);
+      align-items: center;
+    }
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+    .cart-item .item-img {
+      width: 64px;
+      height: 64px;
+      background: var(--gray-100);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .cart-item .item-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .cart-item .item-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .cart-item .item-info h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cart-item .item-info .item-price {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .cart-item .item-info .item-gender {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--gray-600);
+    }
+    .cart-item .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .cart-item .qty-control button {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--gray-200);
+      border-radius: 50%;
+      background: var(--gray-100);
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: inherit;
+      color: var(--dark);
+    }
+    .cart-item .qty-control button:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .cart-item .qty-control span {
+      font-weight: 600;
+      min-width: 24px;
+      text-align: center;
+    }
+    .cart-item .remove-item {
+      background: none;
+      border: none;
+      color: var(--gray-400);
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: var(--transition);
+      padding: 4px;
+      flex-shrink: 0;
+    }
+    .cart-item .remove-item:hover {
+      color: #ef4444;
+    }
+
+    .cart-footer {
+      padding: 20px 24px;
+      border-top: 1px solid var(--gray-200);
+      flex-shrink: 0;
+      background: var(--gray-100);
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+    .cart-footer .total-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .cart-footer .total-row .total-amount {
+      color: var(--primary);
+    }
+    .cart-footer .checkout-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: inherit;
+    }
+    .cart-footer .checkout-btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(108, 59, 241, 0.3);
+    }
+
+    /* ===== TOAST ===== */
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--dark);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      z-index: 3000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+    }
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+    .toast i {
+      font-size: 1.2rem;
+    }
+    .toast.success i {
+      color: var(--accent);
+    }
+    .toast.error i {
+      color: #ef4444;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--dark);
+      color: var(--gray-400);
+      padding: 48px 0 24px;
+      margin-top: auto;
+      border-radius: 48px 48px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .footer h4 {
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+    .footer p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+    .footer ul li {
+      margin-bottom: 8px;
+    }
+    .footer ul li a {
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .footer ul li a:hover {
+      color: var(--primary-light);
+    }
+    .footer .socials {
+      display: flex;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .footer .socials a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      color: var(--gray-400);
+      font-size: 1.1rem;
+    }
+    .footer .socials a:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-3px);
+    }
+    .footer .bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero .container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-content .btn-group {
+        justify-content: center;
+      }
+      .hero-image .hero-icon {
+        font-size: 6rem;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .search-wrap {
+        max-width: 300px;
+      }
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .search-wrap {
+        order: 3;
+        flex: 1 1 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0 0 8px;
+      }
+      .search-wrap input {
+        padding: 10px 16px 10px 40px;
+        font-size: 0.9rem;
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 12px 0 4px;
+        gap: 8px;
+      }
+      .header-actions {
+        gap: 4px;
+      }
+
+      .hero {
+        padding: 40px 0 48px;
+        border-radius: 0 0 32px 32px;
+      }
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 16px;
+      }
+
+      .cart-sidebar {
+        width: 100%;
+        max-width: 100%;
+        right: -100%;
+      }
+
+      .footer {
+        border-radius: 24px 24px 0 0;
+        padding: 32px 0 16px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+
+      .gender-tabs .tab-btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 14px;
+      }
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .product-card .body {
+        padding: 12px 14px 14px;
+      }
+      .product-card .body h3 {
+        font-size: 0.9rem;
+      }
+      .product-card .body .price-row .current {
+        font-size: 1.05rem;
+      }
+      .product-card .body .add-btn {
+        font-size: 0.8rem;
+        padding: 8px;
+      }
+      .product-card .image-wrap {
+        height: 150px;
+        padding: 12px;
+      }
+      .hero-content h1 {
+        font-size: 1.7rem;
+      }
+      .btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+      }
+      .section-header h2 {
+        font-size: 1.3rem;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .footer .socials {
+        justify-content: center;
+      }
+      .toast {
+        font-size: 0.85rem;
+        padding: 12px 20px;
+        white-space: normal;
+        max-width: 90vw;
+      }
+      .gender-tabs .tab-btn {
+        padding: 8px 14px;
+        font-size: 0.8rem;
+        gap: 6px;
+      }
+    }
+
+    .cart-items::-webkit-scrollbar {
+      width: 4px;
+    }
+    .cart-items::-webkit-scrollbar-track {
+      background: var(--gray-100);
+    }
+    .cart-items::-webkit-scrollbar-thumb {
+      background: var(--gray-400);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <i class="fas fa-shoe-prints"></i> DECENT <span>VUITITION</span>
+      </a>
+
+      <div class="search-wrap">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="searchInput" placeholder="Search 50 footwear styles..." />
+        <button class="search-clear" id="searchClear" aria-label="Clear search">
+          <i class="fas fa-times-circle"></i>
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Wishlist">
+          <i class="far fa-heart"></i>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge">👟 50 Premium Footwear Styles</div>
+        <h1>
+          Step Into <span class="highlight-male">Style</span> &amp;
+          <span class="highlight-female">Elegance</span>
+        </h1>
+        <p>Discover our curated collection of 50 premium footwear styles for men and women. Designed for comfort, crafted for life.</p>
+        <div class="btn-group">
+          <a href="#products" class="btn btn-primary">
+            <i class="fas fa-arrow-right"></i> Shop Now
+          </a>
+          <a href="#products" class="btn btn-outline" style="border-color:rgba(255,255,255,0.3);color:#fff;">
+            Explore Collection
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-icon">
+          <i class="fas fa-shoe-prints"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <!-- Gender Tabs -->
+      <div class="gender-tabs" id="genderTabs">
+        <button class="tab-btn active-all" data-gender="all">
+          <i class="fas fa-th-list"></i> All (50)
+        </button>
+        <button class="tab-btn" data-gender="male">
+          <i class="fas fa-mars"></i> Men
+        </button>
+        <button class="tab-btn" data-gender="female">
+          <i class="fas fa-venus"></i> Women
+        </button>
+      </div>
+
+      <div class="section-header">
+        <h2><i class="fas fa-fire"></i> <span id="categoryTitle">All Footwear</span></h2>
+        <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2><i class="fas fa-shopping-bag"></i> Your Cart</h2>
+      <button class="close-btn" id="closeCart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="empty-msg">
+        <i class="fas fa-box-open"></i>
+        Your cart is empty.<br />
+        <span style="font-size:0.9rem;color:var(--gray-400);">Start adding some great footwear!</span>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total</span>
+        <span class="total-amount" id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">
+        <i class="fas fa-lock"></i> Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMsg">Added to cart!</span>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4><i class="fas fa-shoe-prints" style="color:var(--primary-light);"></i> DECENT VUITITION</h4>
+          <p>Premium footwear for the discerning individual. Quality, comfort, and style — all in one place.</p>
+          <div class="socials">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">Men's Collection</a></li>
+            <li><a href="#">Women's Collection</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-envelope" style="width:20px;"></i> ozoemenankechi@gmail.com</li>
+            <li><i class="fas fa-phone" style="width:20px;"></i> +2348038887117</li>
+            <li><i class="fas fa-map-marker-alt" style="width:20px;"></i>Victory B plaza.Ochanger</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom">
+        &copy; 2026 DECENT VUITITION. All rights reserved. Built with <i class="fas fa-heart" style="color:var(--secondary);"></i>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================
+    // 50 FOOTWEAR PRODUCTS — Men & Women
+    // ==========================================
+    const products = [
+      // ===== MEN'S FOOTWEAR (25 products) =====
+      { id: 1, name: 'Classic Leather Oxfords', category: 'Men', gender: 'male', price: 129.99, originalPrice: 169.99,
+        rating: 4.8, reviews: 312, image: 'images/Classic Leather Oxfords.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 2, name: 'Premium Suede Loafers', category: 'Men', gender: 'male', price: 89.99, originalPrice: 119.99,
+        rating: 4.5, reviews: 189, image: 'images/Premium Suede Loafers.webp',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 3, name: 'Athletic Running Sneakers', category: 'Men', gender: 'male', price: 119.99, originalPrice: 149.99,
+        rating: 4.9, reviews: 423, image: 'images/Athletic Running Sneakers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 4, name: 'Leather Chelsea Boots', category: 'Men', gender: 'male', price: 159.99, originalPrice: null,
+        rating: 4.6, reviews: 267, image: 'images/Leather Chelsea Boots.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 5, name: 'Slip-on Casual Sneakers', category: 'Men', gender: 'male', price: 74.99, originalPrice: null,
+        rating: 4.4, reviews: 176, image: 'images/Slip-on Casual Sneakers.jpg',
+        badge: null, badgeText: null },
+      { id: 6, name: 'Hiking Boots Waterproof', category: 'Men', gender: 'male', price: 189.99, originalPrice: null,
+        rating: 4.7, reviews: 145, image: 'images/Hiking Boots Waterproof.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 7, name: 'Formal Derby Shoes', category: 'Men', gender: 'male', price: 109.99, originalPrice: 139.99,
+        rating: 4.6, reviews: 198, image: 'images/Formal Derby Shoes.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 8, name: 'Suede Desert Boots', category: 'Men', gender: 'male', price: 139.99, originalPrice: 179.99,
+        rating: 4.5, reviews: 167, image: 'images/men black.avif',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 9, name: 'Performance Training Shoes', category: 'Men', gender: 'male', price: 99.99, originalPrice: null,
+        rating: 4.8, reviews: 289, image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&h=300&fit=crop&crop=center',
+        badge: 'new', badgeText: 'New' },
+      { id: 10, name: 'Monk Strap Dress Shoes', category: 'Men', gender: 'male', price: 169.99, originalPrice: null,
+        rating: 4.7, reviews: 134, image: 'images/Monk Strap Dress Shoes.jpeg',
+        badge: null, badgeText: null },
+      { id: 11, name: 'Canvas Espadrilles', category: 'Men', gender: 'male', price: 44.99, originalPrice: null,
+        rating: 4.1, reviews: 68, image: 'images/Canvas Espadrilles.jpg',
+        badge: 'new', badgeText: 'New' },
+      { id: 12, name: 'Leather Moccasins', category: 'Men', gender: 'male', price: 94.99, originalPrice: 124.99,
+        rating: 4.3, reviews: 112, image: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=300&h=300&fit=crop&crop=center',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 13, name: 'Trail Running Shoes', category: 'Men', gender: 'male', price: 134.99, originalPrice: null,
+        rating: 4.6, reviews: 203, image: 'images/Trail Running Shoes.jpeg',
+        badge: null, badgeText: null },
+      { id: 14, name: 'Wingtip Brogues', category: 'Men', gender: 'male', price: 149.99, originalPrice: 189.99,
+        rating: 4.7, reviews: 156, image: 'images/Wingtip Brogues.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 15, name: 'Suede Chukka Boots', category: 'Men', gender: 'male', price: 124.99, originalPrice: 159.99,
+        rating: 4.4, reviews: 134, image: 'images/Suede Chukka Boots.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 16, name: 'Lightweight Runners', category: 'Men', gender: 'male', price: 84.99, originalPrice: null,
+        rating: 4.3, reviews: 178, image: 'images/sdsdx.jpeg',
+        badge: null, badgeText: null },
+      { id: 17, name: 'Driving Loafers', category: 'Men', gender: 'male', price: 69.99, originalPrice: 89.99,
+        rating: 4.2, reviews: 98, image: 'images/Driving Loafers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 18, name: 'Tactical Boots', category: 'Men', gender: 'male', price: 179.99, originalPrice: null,
+        rating: 4.8, reviews: 87, image: 'images/dxsssss.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 19, name: 'Suede Penny Loafers', category: 'Men', gender: 'male', price: 79.99, originalPrice: 109.99,
+        rating: 4.3, reviews: 145, image: 'images/Suede Penny Loafers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 20, name: 'Cross Training Sneakers', category: 'Men', gender: 'male', price: 104.99, originalPrice: null,
+        rating: 4.5, reviews: 212, image: 'images/Cross Training Sneakers.jpeg',
+        badge: null, badgeText: null },
+      { id: 21, name: 'Dress Oxfords Cap Toe', category: 'Men', gender: 'male', price: 159.99, originalPrice: 199.99,
+        rating: 4.9, reviews: 256, image: 'images/Dress Oxfords Cap Toe.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 22, name: 'Winter Snow Boots', category: 'Men', gender: 'male', price: 199.99, originalPrice: null,
+        rating: 4.6, reviews: 92, image: 'images/Winter Snow Boots.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 23, name: 'Flexible Trail Runners', category: 'Men', gender: 'male', price: 114.99, originalPrice: 144.99,
+        rating: 4.4, reviews: 167, image: 'images/Flexible Trail Runners.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 24, name: 'Italian Leather Tassels', category: 'Men', gender: 'male', price: 139.99, originalPrice: null,
+        rating: 4.5, reviews: 78, image: 'images/italian.jpeg',
+        badge: null, badgeText: null },
+      { id: 25, name: 'Waterproof Hiking Boots', category: 'Men', gender: 'male', price: 219.99, originalPrice: 269.99,
+        rating: 4.8, reviews: 134, image: 'images/Waterproof Hiking Boots.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+
+      // ===== WOMEN'S FOOTWEAR (25 products) =====
+      { id: 26, name: 'Elegant Stiletto Heels', category: 'Women', gender: 'female', price: 149.99, originalPrice: null,
+        rating: 4.7, reviews: 245, image: 'images/Elegant Stiletto Heels.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 27, name: 'Chic Block Heel Sandals', category: 'Women', gender: 'female', price: 79.99, originalPrice: null,
+        rating: 4.4, reviews: 156, image: 'images/Chic Block Heel Sandals.jpeg',
+        badge: null, badgeText: null },
+      { id: 28, name: 'Ballet Flat Shoes', category: 'Women', gender: 'female', price: 59.99, originalPrice: 79.99,
+        rating: 4.3, reviews: 134, image: 'images/Ballet Flat Shoes.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 29, name: 'Strappy Wedge Sandals', category: 'Women', gender: 'female', price: 69.99, originalPrice: 99.99,
+        rating: 4.2, reviews: 98, image: 'images/Strappy Wedge Sandals.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 30, name: 'Kitten Heel Pumps', category: 'Women', gender: 'female', price: 99.99, originalPrice: 129.99,
+        rating: 4.5, reviews: 203, image: 'images/kitten Heel Pumps.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 31, name: 'Espadrille Flats', category: 'Women', gender: 'female', price: 49.99, originalPrice: 64.99,
+        rating: 4.1, reviews: 87, image: 'images/Espadrille Flats.jpg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 32, name: 'Ankle Strap Heels', category: 'Women', gender: 'female', price: 89.99, originalPrice: null,
+        rating: 4.4, reviews: 122, image: 'images/Ankle Strap Heels.jpeg',
+        badge: null, badgeText: null },
+      { id: 33, name: 'Comfort Mule Slippers', category: 'Women', gender: 'female', price: 39.99, originalPrice: 54.99,
+        rating: 4.3, reviews: 91, image: 'images/Comfort Mule Slippers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 34, name: 'Gladiator Sandals', category: 'Women', gender: 'female', price: 54.99, originalPrice: 74.99,
+        rating: 4.0, reviews: 76, image: 'images/Gladiator Sandals.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 35, name: 'Pointed Toe Flats', category: 'Women', gender: 'female', price: 64.99, originalPrice: 84.99,
+        rating: 4.2, reviews: 112, image: 'images/Pointed Toe Flats.avif',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 36, name: 'Chunky Heel Booties', category: 'Women', gender: 'female', price: 109.99, originalPrice: 149.99,
+        rating: 4.6, reviews: 188, image: 'images/Chunky Heel Booties.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 37, name: 'Slingback Pumps', category: 'Women', gender: 'female', price: 119.99, originalPrice: null,
+        rating: 4.5, reviews: 143, image: 'images/Slingback Pumps.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 38, name: 'Leather Riding Boots', category: 'Women', gender: 'female', price: 199.99, originalPrice: 259.99,
+        rating: 4.8, reviews: 167, image: 'images/Leather Riding Boots.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 39, name: 'D\'Orsay Flats', category: 'Women', gender: 'female', price: 74.99, originalPrice: null,
+        rating: 4.3, reviews: 89, image: 'images/Orsay Flats.jpeg',
+        badge: null, badgeText: null },
+      { id: 40, name: 'Platform Sneakers', category: 'Women', gender: 'female', price: 94.99, originalPrice: 124.99,
+        rating: 4.4, reviews: 156, image: 'images/Platform Sneakers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 41, name: 'T-Strap Heels', category: 'Women', gender: 'female', price: 129.99, originalPrice: null,
+        rating: 4.6, reviews: 112, image: 'images/T-Strap Heels.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 42, name: 'Furry Slide Slippers', category: 'Women', gender: 'female', price: 34.99, originalPrice: 49.99,
+        rating: 4.1, reviews: 67, image: 'images/Furry Slide Slippers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 43, name: 'Peep Toe Pumps', category: 'Women', gender: 'female', price: 89.99, originalPrice: 119.99,
+        rating: 4.3, reviews: 98, image: 'images/Peep Toe Pumps 2.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 44, name: 'Lace Up Boots', category: 'Women', gender: 'female', price: 169.99, originalPrice: null,
+        rating: 4.7, reviews: 134, image: 'images/Lace Up Boots.jpeg',
+        badge: null, badgeText: null },
+      { id: 45, name: 'Mary Jane Heels', category: 'Women', gender: 'female', price: 79.99, originalPrice: 99.99,
+        rating: 4.2, reviews: 78, image: 'images/Mary Jane Heels.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 46, name: 'Wedged Espadrilles', category: 'Women', gender: 'female', price: 59.99, originalPrice: 79.99,
+        rating: 4.1, reviews: 92, image: 'images/Wedged Espadrilles.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 47, name: 'Stiletto Booties', category: 'Women', gender: 'female', price: 139.99, originalPrice: 179.99,
+        rating: 4.6, reviews: 145, image: 'images/Stiletto Booties.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 48, name: 'Comfort Walking Shoes', category: 'Women', gender: 'female', price: 84.99, originalPrice: null,
+        rating: 4.4, reviews: 167, image: 'images/Comfort Walking Shoes.jpeg',
+        badge: 'new', badgeText: 'New' },
+      { id: 49, name: 'Velvet Loafers', category: 'Women', gender: 'female', price: 69.99, originalPrice: 89.99,
+        rating: 4.3, reviews: 76, image: 'images/Velvet Loafers.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+      { id: 50, name: 'Knee High Boots', category: 'Women', gender: 'female', price: 229.99, originalPrice: 289.99,
+        rating: 4.9, reviews: 156, image: 'images/Knee High Boots.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+        { id: 38, name: 'Leather Riding Boots', category: 'Women', gender: 'female', price: 199.99, originalPrice: 259.99,
+        rating: 4.8, reviews: 167, image: 'images/mine.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+        { id: 38, name: 'Leather Riding Boots', category: 'Women', gender: 'female', price: 199.99, originalPrice: 259.99,
+        rating: 4.8, reviews: 167, image: 'images/rainbow.jpeg',
+        badge: 'sale', badgeText: 'Sale' },
+    ];
+
+    // ==========================================
+    // STATE
+    // ==========================================
+    let cart = [];
+    let cartCount = 0;
+    let currentGender = 'all';
+    let searchQuery = '';
+
+    // ==========================================
+    // DOM REFS
+    // ==========================================
+    const grid = document.getElementById('productGrid');
+    const cartItemsEl = document.getElementById('cartItems');
+    const cartCountEl = document.getElementById('cartCount');
+    const cartTotalEl = document.getElementById('cartTotal');
+    const cartToggle = document.getElementById('cartToggle');
+    const closeCart = document.getElementById('closeCart');
+    const overlay = document.getElementById('cartOverlay');
+    const sidebar = document.getElementById('cartSidebar');
+    const toastEl = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+    const categoryTitle = document.getElementById('categoryTitle');
+    const genderTabs = document.getElementById('genderTabs');
+
+    // ==========================================
+    // RENDER PRODUCTS
+    // ==========================================
+    function renderProducts() {
+      const query = searchQuery.toLowerCase().trim();
+      let filtered = products.filter(p =>
+        (p.name.toLowerCase().includes(query) ||
+          p.category.toLowerCase().includes(query)) &&
+        (currentGender === 'all' || p.gender === currentGender)
+      );
+
+      if (searchQuery.length > 0) {
+        searchClear.classList.add('visible');
+      } else {
+        searchClear.classList.remove('visible');
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column:1/-1;text-align:center;padding:60px 0;color:var(--gray-600);">
+            <i class="fas fa-search" style="font-size:2.4rem;color:var(--gray-400);display:block;margin-bottom:12px;"></i>
+            No footwear found for "<strong>${searchQuery || 'this filter'}</strong>"
+          </div>
+        `;
+        return;
+      }
+
+      const genderNames = {
+        all: `All Footwear (${filtered.length})`,
+        male: `👞 Men's Collection (${filtered.length})`,
+        female: `👠 Women's Collection (${filtered.length})`
+      };
+      categoryTitle.textContent = genderNames[currentGender] || 'All Footwear';
+
+      grid.innerHTML = filtered.map(p => {
+        const isInCart = cart.some(item => item.id === p.id);
+        const badgeHtml = p.badge ?
+          `<span class="badge-tag ${p.badge}">${p.badgeText}</span>` :
+          '';
+        const genderBadge = p.gender === 'male' ?
+          `<span class="badge-tag male"><i class="fas fa-mars"></i> Men</span>` :
+          `<span class="badge-tag female"><i class="fas fa-venus"></i> Women</span>`;
+        const originalHtml = p.originalPrice ?
+          `<span class="original">$${p.originalPrice.toFixed(2)}</span>` :
+          '';
+        const stars = '★'.repeat(Math.floor(p.rating)) + '☆'.repeat(5 - Math.floor(p.rating));
+        const genderIcon = p.gender === 'male' ? 'fa-mars' : 'fa-venus';
+        const genderColor = p.gender === 'male' ? 'var(--male-color)' : 'var(--female-color)';
+        const btnClass = p.gender === 'male' ? 'btn-male-style' : 'btn-female-style';
+
+        return `
+          <div class="product-card" data-id="${p.id}">
+            <div class="image-wrap">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" />
+              ${badgeHtml}
+              ${genderBadge}
+            </div>
+            <div class="body">
+              <div class="category">
+                <i class="fas ${genderIcon}" style="color:${genderColor};"></i>
+                ${p.category}
+              </div>
+              <h3>${p.name}</h3>
+              <div class="rating">
+                ${stars.slice(0,5)} <span>(${p.reviews})</span>
+              </div>
+              <div class="price-row">
+                <span class="current">$${p.price.toFixed(2)}</span>
+                ${originalHtml}
+              </div>
+              <button class="add-btn ${isInCart ? 'in-cart' : ''} ${btnClass}" data-id="${p.id}">
+                ${isInCart ? '<i class="fas fa-check"></i> In Cart' : '<i class="fas fa-plus"></i> Add to Cart'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.add-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          handleAddToCart(id);
+        });
+      });
+    }
+
+    // ==========================================
+    // CART LOGIC
+    // ==========================================
+    function handleAddToCart(id) {
+      const product = products.find(p => p.id === id);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        cart = cart.filter(item => item.id !== id);
+        showToast('Removed from cart', 'error');
+      } else {
+        cart.push({ ...product, quantity: 1 });
+        showToast(`${product.name} added to cart!`, 'success');
+      }
+
+      updateCartUI();
+      renderProducts();
+    }
+
+    function updateCartUI() {
+      cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+      cartCountEl.textContent = cartCount;
+
+      const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      cartTotalEl.textContent = `$${total.toFixed(2)}`;
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `
+          <div class="empty-msg">
+            <i class="fas fa-box-open"></i>
+            Your cart is empty.<br />
+            <span style="font-size:0.9rem;color:var(--gray-400);">Start adding some great footwear!</span>
+          </div>
+        `;
+        return;
+      }
+
+      cartItemsEl.innerHTML = cart.map(item => {
+        const genderIcon = item.gender === 'male' ? 'fa-mars' : 'fa-venus';
+        const genderName = item.gender === 'male' ? 'Men' : 'Women';
+        return `
+          <div class="cart-item" data-id="${item.id}">
+            <div class="item-img">
+              <img src="${item.image}" alt="${item.name}" />
+            </div>
+            <div class="item-info">
+              <h4>${item.name}</h4>
+              <div class="item-gender"><i class="fas ${genderIcon}"></i> ${genderName}</div>
+              <div class="item-price">$${(item.price * item.quantity).toFixed(2)}</div>
+              <div class="qty-control">
+                <button class="qty-dec" data-id="${item.id}">−</button>
+                <span>${item.quantity}</span>
+                <button class="qty-inc" data-id="${item.id}">+</button>
+              </div>
+            </div>
+            <button class="remove-item" data-id="${item.id}"><i class="fas fa-trash-alt"></i></button>
+          </div>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.qty-inc').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          changeQty(id, 1);
+        });
+      });
+      document.querySelectorAll('.qty-dec').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          changeQty(id, -1);
+        });
+      });
+      document.querySelectorAll('.remove-item').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = parseInt(btn.dataset.id);
+          cart = cart.filter(item => item.id !== id);
+          updateCartUI();
+          renderProducts();
+          showToast('Item removed', 'error');
+        });
+      });
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        cart = cart.filter(i => i.id !== id);
+      }
+      updateCartUI();
+      renderProducts();
+    }
+
+    // ==========================================
+    // SEARCH FUNCTIONALITY
+    // ==========================================
+    function handleSearch() {
+      searchQuery = searchInput.value;
+      renderProducts();
+    }
+
+    searchInput.addEventListener('input', handleSearch);
+
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      searchQuery = '';
+      renderProducts();
+      searchInput.focus();
+    });
+
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        handleSearch();
+      }
+    });
+
+    // ==========================================
+    // TOAST
+    // ==========================================
+    let toastTimeout;
+
+    function showToast(msg, type = 'success') {
+      toastMsg.textContent = msg;
+      toastEl.className = 'toast ' + type;
+      toastEl.querySelector('i').className = type === 'success' ? 'fas fa-check-circle' : 'fas fa-times-circle';
+      toastEl.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toastEl.classList.remove('show');
+      }, 2400);
+    }
+
+    // ==========================================
+    // CART SIDEBAR TOGGLE
+    // ==========================================
+    function openCart() {
+      sidebar.classList.add('open');
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCartFn() {
+      sidebar.classList.remove('open');
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    cartToggle.addEventListener('click', openCart);
+    closeCart.addEventListener('click', closeCartFn);
+    overlay.addEventListener('click', closeCartFn);
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeCartFn();
+    });
+
+    // ==========================================
+    // GENDER FILTER
+    // ==========================================
+    genderTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-btn');
+      if (!btn) return;
+      const gender = btn.dataset.gender;
+      currentGender = gender;
+
+      document.querySelectorAll('.tab-btn').forEach(t => {
+        t.className = 'tab-btn';
+        if (t.dataset.gender === 'all') t.classList.remove('active-all');
+        if (t.dataset.gender === 'male') t.classList.remove('active-male');
+        if (t.dataset.gender === 'female') t.classList.remove('active-female');
+      });
+      if (gender === 'all') btn.classList.add('active-all');
+      else if (gender === 'male') btn.classList.add('active-male');
+      else if (gender === 'female') btn.classList.add('active-female');
+
+      renderProducts();
+    });
+
+    // ==========================================
+    // CHECKOUT
+    // ==========================================
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      if (cart.length === 0) {
+        showToast('Your cart is empty!', 'error');
+        return;
+      }
+      const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      showToast(`🛍️ Order placed! Total: $${total.toFixed(2)}`, 'success');
+      cart = [];
+      updateCartUI();
+      renderProducts();
+      closeCartFn();
+    });
+
+    // ==========================================
+    // MOBILE MENU
+    // ==========================================
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // ==========================================
+    // INIT
+    // ==========================================
+    renderProducts();
+    updateCartUI();
+
+    // Set default active tab
+    document.querySelector('.tab-btn[data-gender="all"]').classList.add('active-all');
+  </script>
+
+</body>
+</html>
